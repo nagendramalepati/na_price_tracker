@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:01:33+00:00",
+ "updated": "2026-12-04T05:31:32+00:00",
  "products": [
   {
    "history": [
@@ -1186,6 +1186,10 @@
     {
      "t": "2026-12-04T05:01:13+00:00",
      "price": 7099.67
+    },
+    {
+     "t": "2026-12-04T05:31:32+00:00",
+     "price": 7084.94
     }
    ],
    "alerted": false,
@@ -1196,11 +1200,11 @@
    "currency_symbol": "A$",
    "check_every_hours": 0.5,
    "track_until": "2027-02-28",
-   "last_attempt": "2026-12-04T05:01:13+00:00",
-   "last_checked": "2026-12-04T05:01:13+00:00",
-   "last_price": 7099.67,
+   "last_attempt": "2026-12-04T05:31:32+00:00",
+   "last_checked": "2026-12-04T05:31:32+00:00",
+   "last_price": 7084.94,
    "last_error": null,
-   "method": "XAU spot 5,538.09 AUD/oz + 6.33% premium",
+   "method": "XAU spot 5,526.60 AUD/oz + 6.33% premium",
    "status": "tracking"
   }
  ]
